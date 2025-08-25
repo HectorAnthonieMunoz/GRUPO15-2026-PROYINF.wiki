@@ -1,14 +1,15 @@
-# Objetivos y criterios de éxito
+Esta sección describe los objetivos principales del proyecto y los criterios que permitirán evaluar su éxito.
 
 ## Objetivo general
-Desarrollar un sistema que permita gestionar XXX de forma eficiente.
+[Especificar aquí el propósito principal del sistema.  
+Ejemplo: "Desarrollar una plataforma para gestionar reservas en línea de forma rápida y segura."]
 
 ## Objetivos específicos
-- Implementar un registro de usuarios.
-- Diseñar un módulo de reportes.
-- Asegurar escalabilidad del sistema.
+- [Ejemplo: Permitir a los usuarios registrarse e iniciar sesión.]
+- [Ejemplo: Implementar un sistema de notificaciones automáticas.]
+- [Ejemplo: Generar reportes con métricas del sistema.]
 
 ## Criterios de éxito
-- El sistema debe ser capaz de manejar al menos 100 usuarios concurrentes.
-- La información debe quedar respaldada en una base de datos.
-- La interfaz debe ser accesible en dispositivos móviles.
+- [Ejemplo: La aplicación soporta al menos 100 usuarios concurrentes.]
+- [Ejemplo: Todos los datos quedan almacenados en una base de datos segura.]
+- [Ejemplo: La interfaz es accesible desde dispositivos móviles.]
