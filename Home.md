@@ -1,12 +1,14 @@
-Bienvenido a la documentación del proyecto.  
-Esta Wiki reúne la información solicitada en el **Hito 1** y servirá como base para la documentación del proyecto durante todo el semestre.
+Bienvenid@.  
+
+Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto.
 
 ---
 
 ## Contenido del Hito 1
 
 1. [Objetivos y criterios de éxito](./Objetivos-y-criterios-de-exito)  
-   Definición del objetivo general, objetivos específicos y los criterios que permitirán medir el éxito del sistema.
+
+./Objetivos-y-criterios-de-exito
 
 2. [Actores relevantes y Diagrama de contexto](./Actores-y-diagrama-contexto)  
    Identificación de los actores principales del sistema y representación gráfica de sus interacciones mediante un diagrama de contexto.
