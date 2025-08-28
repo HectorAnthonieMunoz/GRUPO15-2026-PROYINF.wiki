@@ -13,7 +13,8 @@ Transformar el modelo de negocio de préstamos de consumo para hacerlo 100% digi
 - Mejora en la satisfacción del cliente.
 - Integración exitosa con servicios externos (firma digital, biometría, scoring).
 
-<p align='center'>
-  <a href='./Home'>Volver a Home</a>
+<p align='center' style='font-family:sans-serif; font-size:14px;'>
+  <a href='./Home' style='color:#0366d6; text-decoration:none;'>Volver a Home</a>
 </p>
+
 
