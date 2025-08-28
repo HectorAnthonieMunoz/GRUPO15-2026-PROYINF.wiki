@@ -7,9 +7,9 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 ### Contenido del Hito 1
 
-1. [Objetivos y criterios de éxito](./Objetivos-y-criterios-de-exito)  
+1. [Objetivos y Criterios de éxito](./Objetivos-y-Criterios-de-éxito)  
 
-2. [Actores relevantes y Diagrama de contexto](./Actores-y-diagrama-contexto)  
+2. [Actores relevantes y Diagrama de contexto](./Actores-Relevantes-y-Diagrama-de-contexto)  
 
 3. [Modelo de dominio](./Modelo-de-dominio)  
 
