@@ -1,10 +1,10 @@
-Bienvenid@.  
+##Bienvenid@.  
 
 Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto.
 
 ---
 
-## Contenido del Hito 1
+### Contenido del Hito 1
 
 1. [Objetivos y criterios de éxito](./Objetivos-y-criterios-de-exito)  
 
