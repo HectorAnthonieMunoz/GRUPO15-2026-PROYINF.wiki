@@ -1,4 +1,4 @@
-##Bienvenid@.  
+## Bienvenid@.  
 
 Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto.
 
