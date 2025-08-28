@@ -5,4 +5,5 @@
   <em>Tutor:</em> Camilo Araya &nbsp;|&nbsp; <em>Profesor:</em> Ricardo Salas<br>
   <a href='https://github.com/V1centeJ1menez/GRUPOPOGWARE-2025-PROYINF/wiki'>📘 Wiki del Proyecto</a>
 </p>
+
 ---
