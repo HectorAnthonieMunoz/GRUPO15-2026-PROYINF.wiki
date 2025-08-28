@@ -10,3 +10,5 @@ El proyecto se encuentra en fase de diseño del nuevo servicio digital de prést
 - Procesos manuales y lentos.
 - Baja integración tecnológica.
 - SLA de aprobación muy superior al de la competencia.
+
+[Volver](./home)
