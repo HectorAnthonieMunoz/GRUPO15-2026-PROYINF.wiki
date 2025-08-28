@@ -1,15 +1,14 @@
-Esta sección describe los objetivos principales del proyecto y los criterios que permitirán evaluar su éxito.
+### Objetivo General
+Transformar el modelo de negocio de préstamos de consumo para hacerlo 100% digital, escalable y centrado en el cliente.
 
-## Objetivo general
-[Especificar aquí el propósito principal del sistema.  
-Ejemplo: "Desarrollar una plataforma para gestionar reservas en línea de forma rápida y segura."]
+### Objetivos Específicos
+- Digitalizar el proceso completo de otorgamiento de préstamos.
+- Mejorar los KPIs y SLAs del servicio.
+- Facilitar la autoatención a través de canales digitales (Web y App).
+- Recuperar participación de mercado y aumentar la eficiencia operativa.
 
-## Objetivos específicos
-- [Ejemplo: Permitir a los usuarios registrarse e iniciar sesión.]
-- [Ejemplo: Implementar un sistema de notificaciones automáticas.]
-- [Ejemplo: Generar reportes con métricas del sistema.]
-
-## Criterios de éxito
-- [Ejemplo: La aplicación soporta al menos 100 usuarios concurrentes.]
-- [Ejemplo: Todos los datos quedan almacenados en una base de datos segura.]
-- [Ejemplo: La interfaz es accesible desde dispositivos móviles.]
+### Criterios de Éxito
+- Reducción del tiempo de aprobación de préstamos (de 1 semana a menos de 24 hrs).
+- Aumento en la tasa de conversión de solicitudes.
+- Mejora en la satisfacción del cliente.
+- Integración exitosa con servicios externos (firma digital, biometría, scoring).
