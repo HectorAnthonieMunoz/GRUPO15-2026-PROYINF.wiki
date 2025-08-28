@@ -14,4 +14,8 @@
 ### Diagrama de Dominio
 <img width="721" height="478" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/f9ff3360-16d5-4b8c-9044-f74ca4c31701" />
 
-[Volver](./home)
+<p align='center'>
+  <a href='./home' style='text-decoration:none;'>
+    <img src='https://img.shields.io/badge/Volver%20a%20Home-blue?style=for-the-badge' alt='Volver a Home'>
+  </a>
+</p>
