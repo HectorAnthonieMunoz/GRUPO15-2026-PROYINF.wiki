@@ -12,4 +12,4 @@
 - Cada Préstamo tiene múltiples Pagos.
 
 ### Diagrama de Dominio
-*(Puedes incluir aquí un diagrama UML si lo tienes o te ayudo a generarlo)*
+<img width="721" height="478" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/f9ff3360-16d5-4b8c-9044-f74ca4c31701" />
