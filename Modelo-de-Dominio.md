@@ -1,12 +1,12 @@
 ### Entidades Principales
-- **Cliente**: Datos personales, antecedentes financieros.
+- **Cliente (Persona Natural)**: Datos personales, antecedentes financieros.
 - **Préstamo**: Monto, plazo, tasa, estado.
 - **Evaluación**: Puntaje de scoring, reglas de riesgo.
 - **Documento**: Contrato, pagaré, firma digital.
 - **Pago**: Cuotas, estado, canal de pago.
 
 ### Relaciones entre Entidades
-- Un Cliente puede tener múltiples Préstamos.
+- Un Cliente (Persona Natural) puede tener múltiples Préstamos.
 - Cada Préstamo está asociado a una Evaluación.
 - Cada Préstamo genera Documentos que deben ser firmados.
 - Cada Préstamo tiene múltiples Pagos.
