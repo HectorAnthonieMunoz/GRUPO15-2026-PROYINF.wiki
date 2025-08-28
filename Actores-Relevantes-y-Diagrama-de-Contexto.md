@@ -6,7 +6,7 @@
 - **Comunicación**: Canales digitales para notificaciones.
 
 ### Diagrama de Contexto
-#![Diagrama de contexto](https://github.com/user-attachments/assets/e7611b60-9a36-4b76-b70d-a314a63a7894)
+![Diagrama de contexto](https://github.com/user-attachments/assets/e7611b60-9a36-4b76-b70d-a314a63a7894)
 
 ### Flujo de Interacciones
 - Cliente → SISTEMA: Simulación / Solicitud
