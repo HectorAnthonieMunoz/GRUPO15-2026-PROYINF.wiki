@@ -1,6 +1,7 @@
 ## Bienvenid@.  
 
-Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto.
+Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto de transformación digital de préstamos de consumo.
+
 
 ---
 
