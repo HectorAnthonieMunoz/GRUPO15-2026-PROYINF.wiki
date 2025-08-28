@@ -1,6 +1,6 @@
 # Wiki Grupo 03 - Pogware 🦎
 
-- 🏠 Home
+- 🏠 [Home](./home)
 - 🎯 Objetivos y criterios de éxito
 - 👥 Actores y Diagrama de contexto
 - 🧩 Modelo de dominio
