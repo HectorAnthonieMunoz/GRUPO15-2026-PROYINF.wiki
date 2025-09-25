@@ -13,4 +13,7 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 3. [Modelo de dominio](./Modelo-de-dominio)  
 
-4. [Evidencia proyecto base](./Evidencia-proyecto-base)  
+4. [Evidencia proyecto base](./Evidencia-proyecto-base)
+
+
+### Contenido del Hito 2
