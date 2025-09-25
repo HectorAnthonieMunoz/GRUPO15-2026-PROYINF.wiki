@@ -17,3 +17,5 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 
 ### Contenido del Hito 2
+
+1. [Diagramas de Secuencia](./Diagramas-de-secuencia)
