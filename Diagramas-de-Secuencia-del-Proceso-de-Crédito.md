@@ -28,11 +28,12 @@ Describe el flujo cuando existe una campaña de crédito preaprobado para el cli
 
 Ilustra el proceso de firma de documentos una vez aprobado el crédito.
 
-<img width="872" height="707" alt="image" src="https://github.com/user-attachments/assets/98a389df-ba1f-4a4c-a5e4-a055aaa73eef" />
-
+<img width="824" height="692" alt="image" src="https://github.com/user-attachments/assets/a87b6b50-0b78-4b4c-a7bb-63ad246e5eb1" />
 
 ### 5. Conexión con Pago
 **Historia de Usuario:** `H004: Cobranza/Pago de Cuotas`  
 
 Muestra cómo la des-firma se conecta con el módulo de pagos para completar el proceso.
+
+<img width="454" height="532" alt="image" src="https://github.com/user-attachments/assets/2570da03-07da-48db-b5c4-a359513a21a2" />
 
