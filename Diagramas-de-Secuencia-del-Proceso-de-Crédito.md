@@ -27,6 +27,8 @@ Describe el flujo cuando existe una campaña de crédito preaprobado para el cli
 
 Ilustra el proceso de firma de documentos una vez aprobado el crédito.
 
+<img width="872" height="707" alt="image" src="https://github.com/user-attachments/assets/98a389df-ba1f-4a4c-a5e4-a055aaa73eef" />
+
 
 ### 5. Conexión con Pago
 **Historia de Usuario:** `H004: Cobranza/Pago de Cuotas`  
