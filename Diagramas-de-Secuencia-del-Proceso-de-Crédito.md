@@ -19,7 +19,7 @@ Muestra cómo se procesa la solicitud, se evalúa el riesgo y se toma la decisi�
 
 Describe el flujo cuando existe una campaña de crédito preaprobado para el cliente.
 
-<img width="1401" height="811" alt="Captura de pantalla 2025-09-27 224009" src="https://github.com/user-attachments/assets/4c1c513a-8668-4d5f-a9d3-18105a6d865f" />
+<img width="1167" height="537" alt="Captura de pantalla 2025-09-27 224009" src="https://github.com/user-attachments/assets/4c1c513a-8668-4d5f-a9d3-18105a6d865f" />
 
 
 
