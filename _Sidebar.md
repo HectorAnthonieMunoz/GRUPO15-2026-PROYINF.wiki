@@ -14,4 +14,4 @@
 ---
 
 ## ⚡ Hito 2
-- 📐 [Diagramas de Secuencia](./Diagramas-de-secuencia)
+- 📐 [Diagramas de Secuencia](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
