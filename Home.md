@@ -4,7 +4,7 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 
 ---
-> **⚠️ Nota:** Se han incorporado cambios en **2. Actores Relevantes y Diagrama de Contexto** según las observaciones recibidas. Estas modificaciones son parte de la nueva entrega (**HITO 2**).
+> **⚠️ Nota:** Se han incorporado cambios en **2. Actores relevantes y Diagrama de contexto** según las observaciones recibidas. Estas modificaciones son parte de la nueva entrega (**HITO 2**).
 
 ### Contenido del Hito 1
 
