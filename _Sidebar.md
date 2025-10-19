@@ -18,4 +18,4 @@
 
 ## 🎯 Hito 3
 - [Prototipo](./Objetivos-y-Criterios-de-éxito)  
-- [Video](./Actores-Relevantes-y-Diagrama-de-contexto)  
+- [Video Explicación Prototipo](./Actores-Relevantes-y-Diagrama-de-contexto)  
