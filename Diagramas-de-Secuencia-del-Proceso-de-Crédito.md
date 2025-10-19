@@ -19,7 +19,7 @@ Muestra cómo se procesa la solicitud, se evalúa el riesgo y se toma la decisi�
 
 Describe el flujo cuando existe una campaña de crédito preaprobado para el cliente.
 
-<img width="1167" height="537" alt="image" src="https://github.com/user-attachments/assets/19d767d1-e547-44be-b7c9-c5ed80e7fb50" />
+<img width="1357" height="805" alt="Campana_preaprobacion" src="https://github.com/user-attachments/assets/3d1fe472-531d-426f-a4d9-c59d981bacad" />
 
 
 
@@ -28,7 +28,7 @@ Describe el flujo cuando existe una campaña de crédito preaprobado para el cli
 
 Ilustra el proceso de firma de documentos una vez aprobado el crédito.
 
-<img width="824" height="692" alt="image" src="https://github.com/user-attachments/assets/a87b6b50-0b78-4b4c-a7bb-63ad246e5eb1" />
+<img width="824" height="692" alt="Firma_Docs" src="https://github.com/user-attachments/assets/5d2b748b-254c-4d7b-907f-2c66dd7ca8c8" />
 
 ### 5. Conexión con Pago
 **Historia de Usuario:** `H004: Cobranza/Pago de Cuotas`  
