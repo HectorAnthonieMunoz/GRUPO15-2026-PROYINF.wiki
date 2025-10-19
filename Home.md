@@ -3,9 +3,6 @@
 Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto de transformación digital de préstamos de consumo.
 
 
----
-> **⚠️ Nota:** Se han incorporado cambios en **2. Actores relevantes y Diagrama de contexto** según las observaciones recibidas. Estas modificaciones son parte de la nueva entrega (**HITO 2**).
-
 ### Contenido del Hito 1
 
 1. [Objetivos y Criterios de éxito](./Objetivos-y-Criterios-de-éxito)  
