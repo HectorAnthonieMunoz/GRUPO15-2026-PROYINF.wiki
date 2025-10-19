@@ -20,3 +20,9 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 ### Contenido del Hito 2
 
 1. [Diagramas de Secuencia](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
+
+
+### Contenido del Hito 3
+
+1. [Prototipo](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
+2. [Video Avance](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
