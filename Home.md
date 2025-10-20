@@ -22,4 +22,4 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 ### Contenido del Hito 3
 
 1. [Prototipo](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
-2. [Video Explicación del Prototipo](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
+2. [Video Explicación del Prototipo](https://www.youtube.com/watch?v=uc8n8NwmRCM)
