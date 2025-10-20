@@ -22,4 +22,4 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 ### Contenido del Hito 3
 
 1. [Prototipo](https://www.figma.com/design/F8Le4BImk6pgPWQhTaAZEv/Solicitud-de-Credito?node-id=1-3&t=5mODPISsIn85C9Ul-1)
-2. [Video Explicación del Prototipo Simulación/Solicitud](https://www.youtube.com/watch?v=uc8n8NwmRCM)
+2. [Video Explicación del Prototipo Simulación/Solicitud](https://www.youtube.com/watch?v=qvcAIWgAosM)
