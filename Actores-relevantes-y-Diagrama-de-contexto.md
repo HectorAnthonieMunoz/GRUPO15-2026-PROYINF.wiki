@@ -8,7 +8,7 @@
 | Sistema Autenticador (ClaveÚnica / Biometría) | Valida la identidad del cliente antes de la firma digital.                            |
 | Sistema de Pago (Transbank / Webpay / Khipu)  | Procesa pagos de cuotas y confirma estado de transacciones.                           |
 | Entidad de Fondeo (Banco / AFP / Fondo Inversión) | Proporciona liquidez para el desembolso del préstamo aprobado.                        |
-| Sistema de Préstamos Digitales (Entidad Financiera Originadora) | Orquesta todo el proceso digital del préstamo: desde campaña hasta pago.              |
+
 
 ---
 
