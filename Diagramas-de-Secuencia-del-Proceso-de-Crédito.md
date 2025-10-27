@@ -37,3 +37,11 @@ Muestra cómo la des-firma se conecta con el módulo de pagos para completar el 
 
 <img width="454" height="532" alt="image" src="https://github.com/user-attachments/assets/2570da03-07da-48db-b5c4-a359513a21a2" />
 
+
+<p align='center'>
+  <a href='./home' style='text-decoration:none;'>
+    <img src='https://img.shields.io/badge/Volver%20a%20Home-blue?style=for-the-badge' alt='Volver a Home'>
+  </a>
+</p>
+
+
