@@ -6,7 +6,7 @@ En el desarrollo del prototipo se ha utilizado un **stack PERN** (PostgreSQL, Ex
 
 ## Integración con API externa
 
-En cuanto a la conexión con una API externa, se tiene en vista usar el sistema de pago de **Transbank**, cuyos detalles se pueden encontrar en:  
+En cuanto a la conexión con una API externa, se tiene en vista usar el sistema de pago de Transbank, cuyos detalles se pueden encontrar en:  
 [https://www.transbankdevelopers.cl/referencia/webpay#webpay-plus](https://www.transbankdevelopers.cl/referencia/webpay#webpay-plus)
 
 Los endpoints para el testeo del proyecto se almacenan en:
@@ -44,13 +44,13 @@ app.post("/pagar", async (req, res) => {
 });
 ```
 
-Esto retorna una **URL** por la cual el usuario completará el pago, como también una **clave (token)** única de la transacción, que luego se puede confirmar con `Transaction.commit(clave)`.
+Esto retorna una URL por la cual el usuario completará el pago, como también una clave (token) única de la transacción, que luego se puede confirmar con `Transaction.commit(clave)`.
 
 ---
 
 ## Comunicación con Transbank
 
-La comunicación con Transbank también es de tipo **HTTP/REST**, de forma que al hacer un pedido, nuestro microservicio `pagos` se convierte en el cliente.  
+La comunicación con Transbank también es de tipo HTTP/REST, de forma que al hacer un pedido, nuestro microservicio `pagos` se convierte en el cliente.  
 
 El flujo de comunicación entre `pagos` y Transbank sigue la siguiente estructura:
 
