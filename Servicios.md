@@ -63,5 +63,5 @@ El flujo de comunicación entre `pagos` y Transbank sigue la siguiente estructur
 
 ---
 
-##Consideraciones
+## Consideraciones
 Para reflejar este modo de diseño, se tuvo que modificar la estructura original del proyecto y recrear el codigo.
