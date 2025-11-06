@@ -53,5 +53,6 @@ Esto retorna una URL por la cual el usuario completará el pago, como también u
 La comunicación con Transbank también es de tipo HTTP/REST, de forma que al hacer un pedido, nuestro microservicio `pagos` se convierte en el cliente.  
 
 El flujo de comunicación entre `pagos` y Transbank sigue la siguiente estructura:
-
-![Flujo de comunicación](https://github.com/user-attachments/assets/b802d785-37db-4a9a-aba8-1b249b483b6a)
+<p align="center" style="background-color:white; padding:10px;">
+  <img src="https://github.com/user-attachments/assets/b802d785-37db-4a9a-aba8-1b249b483b6a" width="417" height="171" alt="Flujo de comunicación">
+</p>
