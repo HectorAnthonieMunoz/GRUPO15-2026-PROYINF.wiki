@@ -74,7 +74,8 @@ Como ejemplo de un servicio interno desarrollado por el equipo, se implementó e
 Este servicio forma parte del backend , y se comunica con el frontend mediante solicitudes HTTP/REST.
 
 La implementación del controlador correspondiente se muestra a continuación:
-```const express = require('express');
+```js
+const express = require('express');
 const router = express.Router();
 const path = require('path');
 const Simulador = require('../services/simulador'); 
