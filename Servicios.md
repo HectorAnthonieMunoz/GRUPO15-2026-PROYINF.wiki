@@ -96,3 +96,22 @@ router.post('/simular', (req, res) => {
 module.exports = router;
 ```
 
+---
+
+### Comunicación frontend y Microservicio
+
+La comunicación entre el frontend y este microservicio interno se realiza mediante solicitudes HTTP en formato REST, siguiendo el siguiente flujo:
+
+1. El usuario completa los datos del préstamo en la interfaz React.  
+2. El frontend realiza una solicitud `POST` al endpoint `/simular`.  
+3. El backend procesa la solicitud usando la clase `Simulador` y calcula el resultado.  
+4. El microservicio retorna la respuesta en formato JSON.  
+5. El frontend muestra los valores calculados (por ejemplo, monto total, intereses y cuota mensual).
+
+### Endpoints principales
+
+| Método | Ruta | Descripción | Tipo de comunicación |
+|:-------|:------|:-------------|:--------------------|
+| `GET` | `/` | Devuelve la vista HTML del simulador, que permite al usuario ingresar los datos del préstamo. | HTTP |
+| `POST` | `/simular` | Recibe los datos del préstamo desde el frontend (`monto`, `cuotas`, `mespago`, `diapago`, `seguro`), ejecuta los cálculos correspondientes y retorna un objeto JSON con los resultados de la simulación. | HTTP/REST |
+
