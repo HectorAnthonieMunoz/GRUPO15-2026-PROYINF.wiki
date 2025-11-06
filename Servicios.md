@@ -2,7 +2,7 @@ En el desarrollo del prototipo se ha utilizado un **stack PERN** (PostgreSQL, Ex
 
 
 <img width="1200" height="523" alt="Funcionamiento de Stack PERN" src="https://github.com/user-attachments/assets/4df536df-289c-456c-aaf7-013f466149a2" />
-# Integración con API externa
+# Integración con API externa # 
 En cuanto a la conección con una API externa, se tiene en vista usar el sistema se pago de transbank, cuyos detalles se pueden encontrar en https://www.transbankdevelopers.cl/referencia/webpay#webpay-plus.
 Los endpoints para el testeo del proyecto se almacenan en Host: https://webpay3gint.transbank.cl, para hacer uso de ellas se debe poseer una clave Tbk-Api-Key-Id, que corresponde a la identificación del comercio, y una clave Tbk-Api-Key-Secret, que corresponde a la autorización de transback para usar su servicio. Estos van en el archivo routes de cada microservicio, un ejemplo de la implementacion en pagos seria:
 
