@@ -65,3 +65,33 @@ El flujo de comunicación entre `pagos` y Transbank sigue la siguiente estructur
 
 ## Consideraciones
 Para reflejar este modo de diseño, se tuvo que modificar la estructura original del proyecto y recrear el codigo.
+
+---
+
+## Integración con API interna
+
+Como ejemplo de un servicio interno desarrollado por el equipo, se implementó el microservicio de simulación, encargado de calcular los parámetros de un préstamo según los datos ingresados por el usuario.
+Este servicio forma parte del backend , y se comunica con el frontend mediante solicitudes HTTP/REST.
+
+La implementación del controlador correspondiente se muestra a continuación:
+```const express = require('express');
+const router = express.Router();
+const path = require('path');
+const Simulador = require('../services/simulador'); 
+
+router.get('/', (req, res) => {
+  res.sendFile(path.join(__dirname, '../views/simulador.html'));
+});
+
+router.post('/simular', (req, res) => {
+  const { monto, cuotas, mespago, diapago, seguro } = req.body;
+
+  const sim = new Simulador(monto, cuotas, mespago, diapago, seguro);
+  sim.simular();
+
+  res.json(sim); //retorna objeto con valores
+});
+
+module.exports = router;
+```
+
