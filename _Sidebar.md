@@ -11,8 +11,6 @@
 - [Modelo de Dominio](./Modelo-de-dominio)  
 - [Evidencia Proyecto Base](./Evidencia-proyecto-base)
 
----
-
 ## 🎯 Hito 2
 - [Diagramas de Secuencia](./Diagramas-de-Secuencia-del-Proceso-de-Crédito)
 
