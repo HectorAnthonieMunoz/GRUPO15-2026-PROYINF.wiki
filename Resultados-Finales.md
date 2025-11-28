@@ -4,15 +4,15 @@
 
 ## Matriz de Trazabilidad
 
-| Funcionalidades | HU000 | HU001| HU002| HU003| HU004 | HU005 | HU006 | HU007 | HU008 |
-|-----------------|------|------|------|------|------|------|------|------|------|
-| Usuario sin Registro simula |      |  **X**  |      |      |      |     |     **X**  |     | **X**|
-| Usuario con Registro simula|      |    **X**  |      |      |      |      |     |  **X**   |**X**  |
-| Historial Local  |  |  **X** |  |   | |  |  **X** |   |**X**|
-| Historial de simulaciones por usuario  |  |  **X** |  |   | |   | |  **X**  |**X**|
-| Usuario administrativo  |  |   |  |   | |   | |    |**X**|
-| Solicitud como proceso|  |   | **X** |   | |   | |    | |
-| Evaluación de solicitud|  |   | **X** |   | |   | |    | |
+| Funcionalidades | HU000 | HU001| HU002| HU003| HU004 | HU005 | HU006 | HU007 | HU008 | HU009 |
+|-----------------|------|------|------|------|------|------|------|------|------|------|
+| Usuario sin Registro simula |      |  **X**  |      |      |      |     |     **X**  |     | **X**| |
+| Usuario con Registro simula|      |    **X**  |      |      |      |      |     |  **X**   |**X**  | |
+| Historial Local  |  |  **X** |  |   | |  |  **X** |   |**X**| |
+| Historial de simulaciones por usuario  |  |  **X** |  |   | |   | |  **X**  |**X**| |
+| Usuario administrativo  |  |   |  |   | |   | |    |**X**| |
+| Solicitud como proceso|  |   | **X** |   | |   | |    | | |
+| Evaluación de solicitud|  |   | **X** |   | |   | |    | | |
 
 ## ¿Fue un Éxito el Proyecto?
 - En el aspecto de aplicación del aprendizaje teórico visto en clases, lo fue, ya que se pudo aprender a estructurar un proyecto con el stack PERN en base a microservicio, plantilla que desde ahora en adelante es integrada al saber del grupo de trabajo y utilizable a futuro.
