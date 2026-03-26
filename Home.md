@@ -4,6 +4,7 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 Historias de usuario en el siguiente [enlace](https://github.com/HectorAnthonieMunoz/GRUPOPOGWARE-2025-PROYINF/wiki/Historias-de-usuario).
 
+### Hitos Análisis y diseño de software:
 ### Contenido del Hito 1
 
 1. [Objetivos y Criterios de éxito](./Objetivos-y-Criterios-de-éxito)  
