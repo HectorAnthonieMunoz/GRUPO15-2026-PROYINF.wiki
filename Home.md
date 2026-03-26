@@ -2,7 +2,7 @@
 
 Esta Wiki reúne información asociada a cada hito y la documentación general del proyecto de transformación digital de préstamos de consumo.
 
-Historias de usuario en el siguiente [enlace](https://github.com/HectorAnthonieMunoz/GRUPOPOGWARE-2025-PROYINF/wiki/Historias-de-usuario)
+Historias de usuario en el siguiente [enlace](https://github.com/HectorAnthonieMunoz/GRUPOPOGWARE-2025-PROYINF/wiki/Historias-de-usuario).
 
 ### Contenido del Hito 1
 
