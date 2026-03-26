@@ -2,7 +2,7 @@
 
 ## 📂 Navegación
 - [Inicio](./home)
-
+- [Historias de Usuario](https://github.com/HectorAnthonieMunoz/GRUPOPOGWARE-2025-PROYINF/wiki/Historias-de-usuario).
 ---
 
 ## 🎯 Hito 1
