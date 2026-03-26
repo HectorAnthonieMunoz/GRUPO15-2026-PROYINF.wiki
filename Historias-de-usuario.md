@@ -1,8 +1,5 @@
-# 📋 BACKLOG DE HISTORIAS DE USUARIO
 
----
-
-# HU000: Campaña de preaprobación #1
+# HU000: Campaña de preaprobación:
 > **Descripción:**
 > Como persona que no buscaba préstamos activamente,
 > Quiero recibir ofertas de préstamos con montos preaprobados,
@@ -26,7 +23,7 @@ Permite captar clientes pasivos mediante campañas digitales, acelerando el proc
 
 ---
 
-# HU001: Simulación #2:
+# HU001: Simulación:
 > **Descripción:**
 > Como persona interesada en solicitar un préstamo,
 > Quiero conocer las opciones de préstamo que tengo disponibles, el monto y las cuotas,
@@ -45,7 +42,7 @@ Facilita la toma de decisiones del cliente y mejora la conversión hacia la soli
 
 ---
 
-# HU002: Solicitud/Evaluación #3:
+# HU002: Solicitud/Evaluación:
 > **Descripción:**
 > Como persona lista para solicitar un préstamo,
 > Quiero saber si tendré acceso a un préstamo en esta empresa,
@@ -69,7 +66,7 @@ Permite filtrar solicitudes viables y preparar el proceso de firma y desembolso.
 
 ---
 
-# HU004: Firma de Documentos / Desembolso #4:
+# HU004: Firma de Documentos / Desembolso:
 > **Descripción:**
 > Como persona lista para recibir un préstamo,
 > Quiero firmar los documentos necesarios y verificar mi identidad,
@@ -93,7 +90,7 @@ Formaliza el préstamo y activa el flujo financiero, asegurando trazabilidad y c
 
 ---
 
-# HU005: Cobranza / Pago de cuotas #5
+# HU005: Cobranza / Pago de cuotas #5:
 > **Descripción:**
 > Como persona endeudada con un préstamo,
 > Quiero pagar y estar al tanto del estado de mi préstamo,
@@ -120,7 +117,7 @@ Mejora la gestión de cobranza y reduce la morosidad mediante recordatorios auto
 
 ---
 
-# HU006: Usuario sin productos #9:
+# HU006: Usuario sin productos:
 > **Descripción:**
 > Como persona interesada en solicitar un préstamo,
 > Quiero simular un crédito sin necesidad de registrarme,
@@ -145,7 +142,7 @@ Permite captar nuevos clientes mediante simulaciones rápidas, filtrar perfiles 
 
 ---
 
-# HU007: Usuario con productos #10:
+# HU007: Usuario con productos:
 > **Descripción:**
 > Como cliente actual de la institución financiera,
 > Quiero simular y solicitar nuevos créditos desde mi sesión,
@@ -170,7 +167,7 @@ Fomenta la fidelización de clientes actuales, agiliza el proceso de solicitud y
 
 ---
 
-# HU008: Crear auth que separe roles en la aplicación #11:
+# HU008: Crear auth que separe roles en la aplicación:
 > **Descripción:**
 > Como usuario de la aplicación,
 > Quiero que el sistema de autenticación distinga entre los roles de cliente sin registro, cliente del negocio y cliente super usuario,
@@ -200,7 +197,7 @@ Fomenta la fidelización de clientes actuales, agiliza el proceso de solicitud y
 
 ---
 
-# HU009: Integración con Servicio Externo de Validación de Documentos #13:
+# HU009: Integración con Servicio Externo de Validación de Documentos:
 > **Descripción:**
 > Como usuario que está solicitando un préstamo, 
 > Quiero que el sistema envíe mis documentos a la entidad externa encargada de validarlos, 
