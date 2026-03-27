@@ -34,3 +34,5 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 ### Contenido del Hito 5
 
 1. [Resultados Finales](./Resultados-Finales)
+
+<center><h1> Hitos Ingenieria de software: </h1></center>
