@@ -28,4 +28,4 @@
 #INGENIERÍA DE SOFTWARE#
 
 ## 🎯 Hito 1
-- [Servicios](https://github.com/user-attachments/files/26316758/Hito1.pdf)
+- [Introducción](https://github.com/user-attachments/files/26316758/Hito1.pdf)
