@@ -40,3 +40,7 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 ### Contenido del Hito 1
 
 1. [Introduccion de proyecto](https://github.com/user-attachments/files/26316758/Hito1.pdf)
+
+### Contenido del Hito 2
+
+1. [Nuevas HU](./NuevasHU)
