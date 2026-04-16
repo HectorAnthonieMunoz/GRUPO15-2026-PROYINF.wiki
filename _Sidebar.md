@@ -31,4 +31,4 @@
 - [Introducción](https://github.com/user-attachments/files/26316758/Hito1.pdf)
 
 ## 🎯 Hito 2
-- [Nuevas Historias de Usuario](https://github.com/user-attachments/files/26316758/Hito1.pdf)
+- [Nuevas Historias de Usuario](./Nuevas-HU)
