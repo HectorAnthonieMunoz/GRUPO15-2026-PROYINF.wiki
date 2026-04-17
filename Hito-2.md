@@ -1,4 +1,4 @@
-### HU 1
+# HU 1
 **Descripción**: Como usuario registrado de la aplicación quiero simulaciones personalizadas para maximizar las probabilidades de aprobación del crédito.
 
 Criterios de aceptación:
@@ -9,7 +9,7 @@ Post-it relacionados:
 - P-26
 - P-29
 
-### HU 2
+# HU 2
 **Descripción**: Como usuario que va a solicitar un préstamo quiero subir todos los documentos de forma digital para agilizar la solicitud.
 
 Criterios de aceptación:
@@ -31,7 +31,7 @@ Criterios de aceptación:
 Post-it relacionados:
 - P-17
 
-### HU 4
+# HU 4
 **Descripción**: Como cliente quiero que me informen de las probabilidades de aprobación del préstamo para que aprueben el prestamo.
 
 Criterios de aceptación:
@@ -42,7 +42,7 @@ Post-it relacionados:
 - P-29
 - P-39
 
-### HU 5
+# HU 5
 **Descripción**: Como cliente que busca tomar un préstamo quiero una simulación recomendada para saber qué monto es más probable que me aprueben.
 
 Criterios de aceptación:
