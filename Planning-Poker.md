@@ -3,7 +3,7 @@
 Para estimar el esfuerzo de las 5 nuevas Historias de Usuario identificadas, el equipo utilizó la metodología de **Planning Poker**. 
 
 ### Escala de Story Points
-Se ha establecido una escala de puntos basada en la secuencia de Fibonacci, limitada al rango solicitado por el proyecto (**1 a 8**):
+Se ha establecido una escala de puntos basada en la secuencia de Fibonacci, limitada al rango (**1 a 8**):
 * **1-2:** Tareas simples (formularios básicos, textos estáticos).
 * **3-5:** Complejidad media (lógica de negocio, integración de APIs).
 * **8:** Complejidad alta (algoritmos complejos, optimización de datos).
