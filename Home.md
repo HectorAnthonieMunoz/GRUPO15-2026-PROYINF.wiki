@@ -44,3 +44,5 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 ### Contenido del Hito 2
 
 1. [Nuevas HU](./Nuevas-HU)
+
+2. [Planning Poket](./Planning-Poker)
