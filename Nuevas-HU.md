@@ -21,7 +21,7 @@ Post-it relacionados:
 - P-16
 - P-27
 
-### HU 3
+# HU 3
 **Descripción**: Como cliente quiero subir mis antecedentes manualmente para solicitar un préstamo
 
 Criterios de aceptación:
