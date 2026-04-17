@@ -1,9 +1,9 @@
 # HU 1
 **Descripción**: Como usuario registrado de la aplicación quiero simulaciones personalizadas para maximizar las probabilidades de aprobación del crédito.
 
-Criterios de aceptación:
-- Dado que el usuario está registrado y ha ingresado sus datos financieros, cuando solicita una simulación, entonces el sistema muestra una simulación personalizada de crédito.
-- Dado que el sistema genera una simulación personalizada, cuando el usuario revisa el resultado, entonces puede ver una estimación de sus probabilidades de aprobación.
+### 🔹 Criterios de aceptación:
+- **Dado que** el usuario está registrado y ha ingresado sus datos financieros, **cuando** solicita una simulación, **entonces** el sistema muestra una simulación personalizada de crédito.
+- **Dado que** el sistema genera una simulación personalizada, **cuando** el usuario revisa el resultado, **entonces** puede ver una estimación de sus probabilidades de aprobación.
 
 Post-it relacionados:
 - P-26
