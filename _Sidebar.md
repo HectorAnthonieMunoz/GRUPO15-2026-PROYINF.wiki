@@ -34,4 +34,4 @@
 
 ## 🎯 Hito 2
 - [Nuevas Historias de Usuario](./Nuevas-HU)
-- [Planning Poket](./Planning)
+- [Planning Poket](./Planning Poker)
