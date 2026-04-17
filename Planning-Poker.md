@@ -1,7 +1,5 @@
 ## 3- Estimación de Esfuerzo (Planning Poker)
 
-Para estimar el esfuerzo de las 5 nuevas Historias de Usuario identificadas, el equipo utilizó la metodología de **Planning Poker**. 
-
 ### Escala de Story Points
 Se ha establecido una escala de puntos basada en la secuencia de Fibonacci, limitada al rango (**1 a 8**):
 * **1-2:** Tareas simples (formularios básicos, textos estáticos).
