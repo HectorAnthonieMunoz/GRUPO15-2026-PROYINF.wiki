@@ -33,5 +33,5 @@
 - [Introducción](https://github.com/user-attachments/files/26316758/Hito1.pdf)
 
 ## 🎯 Hito 2
-- [Nuevas Historias de Usuario](./Nuevas-HU)
+- [Nuevas HU](./Nuevas-HU)
 - [Planning Poket](./Planning-Poker)
