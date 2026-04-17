@@ -25,7 +25,9 @@
 ## 🎯 Hito 5
 - [Resultados Finales](./Resultados-Finales)
 
-#INGENIERÍA DE SOFTWARE#
+---
+# INGENIERÍA DE SOFTWARE
+---
 
 ## 🎯 Hito 1
 - [Introducción](https://github.com/user-attachments/files/26316758/Hito1.pdf)
