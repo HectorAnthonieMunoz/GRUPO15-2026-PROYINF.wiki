@@ -35,6 +35,6 @@
 ## 🎯 Hito 2
 - [Nuevas HU](./Nuevas-HU)
 - [Nuevo Diagrama](./Nuevo-Diagrama)
-- [Nuevo Modelo]
+- [Nuevo Modelo](./Nuevo-Modelo)
 - [Planning Poker](./Planning-Poker)
 - [Descripcion del proceso ](./Descripcion-del-proceso)
