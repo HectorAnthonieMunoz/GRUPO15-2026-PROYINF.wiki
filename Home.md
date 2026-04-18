@@ -45,7 +45,7 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 1. [Nuevas HU](./Nuevas-HU)
 
-2. [Nuevo Diagrama y Modelo](./Nuevo-Diagrama-y-Modelo)
+2. [Nuevo Diagrama y Modelo](./Nuevo-Diagrama)
 
 3. [Nuevo Modelo](./Nuevo-Modelo)
 
