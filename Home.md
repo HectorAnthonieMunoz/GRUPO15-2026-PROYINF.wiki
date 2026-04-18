@@ -47,6 +47,8 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 2. [Nuevo Diagrama y Modelo](./Nuevo-Diagrama-y-Modelo)
 
-3. [Planning Poket](./Planning-Poker)
+3. [Nuevo Modelo](./Nuevo-Modelo)
 
-4. [Descripcion del proceso](./Descripcion-del-proceso)
+4. [Planning Poket](./Planning-Poker)
+
+5. [Descripcion del proceso](./Descripcion-del-proceso)
