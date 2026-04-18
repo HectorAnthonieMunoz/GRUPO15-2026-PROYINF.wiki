@@ -34,4 +34,4 @@
 
 ## 🎯 Hito 2
 - [Nuevas HU](./Nuevas-HU)
-- [Planning Poket](./Planning-Poker)
+- [Planning Poker](./Planning-Poker)
