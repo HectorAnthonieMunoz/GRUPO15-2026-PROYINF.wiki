@@ -45,6 +45,8 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 1. [Nuevas HU](./Nuevas-HU)
 
-2. [Planning Poket](./Planning-Poker)
+2. [Nuevos Diagramas](./Nuevos-Diagramas)
 
-3. [Descripcion del proceso](./Descripcion-del-proceso)
+3. [Planning Poket](./Planning-Poker)
+
+4. [Descripcion del proceso](./Descripcion-del-proceso)
