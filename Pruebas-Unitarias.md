@@ -10,3 +10,9 @@
 
 ### Objetivo
 Verificar que un usuario autenticado pueda solicitar una recomendación personalizada de crédito.
+
+### Contexto de ejecucion
+* Microservicio auth en ejecución.
+* Microservicio simulacion en ejecución.
+* Usuario registrado previamente.
+* Token JWT válido.
