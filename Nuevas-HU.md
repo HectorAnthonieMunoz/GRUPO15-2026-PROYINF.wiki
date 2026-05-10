@@ -18,8 +18,11 @@ Testing:
 
 
 - **Prueba 2:**
+
 **Objetivo**: Verificar que el sistema rechace la solicitud de recomendación cuando el usuario no envía token de autenticación.
+
 **Estado**: Rechazado.
+
 **Notas**: Se rechaza ya que el sistema no rechaza la solicitud si no te encuentras autentificado.
 
 
@@ -76,5 +79,7 @@ Testing:
 
 
 - **Prueba 2:**
+
 **Objetivo**: Verificar que el sistema ajuste correctamente la simulación recomendada cuando el usuario ingresa un menor nivel de ingreso.
+
 **Estado**: Aprobado.
