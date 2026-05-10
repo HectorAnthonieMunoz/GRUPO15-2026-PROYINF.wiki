@@ -9,6 +9,20 @@ Post-it relacionados:
 - P-26
 - P-29
 
+Testing:
+- **Prueba 1:**
+
+**Objetivo**: Verificar que un usuario autenticado pueda solicitar una recomendación personalizada de crédito.
+
+**Estado**: Aprobado.
+
+
+- **Prueba 2:**
+**Objetivo**: Verificar que el sistema rechace la solicitud de recomendación cuando el usuario no envía token de autenticación.
+**Estado**: Rechazado.
+**Notas**: Se rechaza ya que el sistema no rechaza la solicitud si no te encuentras autentificado.
+
+
 # HU 2
 **Descripción**: Como usuario que va a solicitar un préstamo quiero subir todos los documentos de forma digital para agilizar la solicitud.
 
@@ -52,3 +66,15 @@ Post-it relacionados:
 
 Post-it relacionados:
 - P-34
+
+Testing:
+- **Prueba 1:**
+
+**Objetivo**: Verificar que un usuario autenticado pueda obtener una simulación recomendada correctamente.
+
+**Estado**: Aprobado.
+
+
+- **Prueba 2:**
+**Objetivo**: Verificar que el sistema ajuste correctamente la simulación recomendada cuando el usuario ingresa un menor nivel de ingreso.
+**Estado**: Aprobado.
