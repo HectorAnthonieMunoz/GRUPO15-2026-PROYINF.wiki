@@ -5,3 +5,7 @@
 ### Post-it asociados
 * P-26
 * P-29
+## Nombre del primer caso de prueba 
+"test_recommendation_success"
+# Objetivo
+Verificar que un usuario autenticado pueda solicitar una recomendación personalizada de crédito.
