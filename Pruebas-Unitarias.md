@@ -98,19 +98,11 @@ Como cliente que busca tomar un préstamo quiero una simulación recomendada par
 ### Post-it relacionados
 - P-34
 
----
+
 
 # Endpoint probado
 
 `POST /api/recommendation`
-
----
-
-# Clase de pruebas
-
-`TestRecommendationHU5`
-
----
 
 # Caso de prueba 1
 
@@ -207,6 +199,6 @@ Las pruebas fueron ejecutadas utilizando el framework `unittest` de Python.
 Resultado obtenido:
 
 ```text
-Ran 2 tests in 0.413s
+Ran 2 tests in 0.358s
 
 OK
