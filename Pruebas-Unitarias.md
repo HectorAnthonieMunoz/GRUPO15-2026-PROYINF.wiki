@@ -6,7 +6,7 @@
 * P-26
 * P-29
 ## Primer caso de prueba 
-****Nombre: "test_recommendation_success"
+**Nombre:** "test_recommendation_success"
 
 ### Objetivo
 Verificar que un usuario autenticado pueda solicitar una recomendación personalizada de crédito.
