@@ -214,3 +214,11 @@ OK
 Se consideran ambas pruebas exitosas, con ambos resultados de testing *aprobados*.
 
 **Tiempo de desarrollo**: 3 horas
+
+# Screenshots de las pruebas
+<img width="1294" height="404" alt="Screenshot_test_recommendation" src="https://github.com/user-attachments/assets/0e5cf253-4fbe-4b26-b252-19f3e90a4ebd" />
+Resultado Testing HU1
+
+
+<img width="1640" height="168" alt="Screenshot_test_recommendationHU5" src="https://github.com/user-attachments/assets/bd07c6b8-c984-4834-bd07-a914315e0d15" />
+Resultado Testing HU5
