@@ -77,3 +77,136 @@ La prueba falló, ya que el sistema permitió generar una recomendación sin aut
 
 ### Estado 
 Fallido
+
+
+
+
+
+
+# Pruebas Unitarias – HU5
+
+## Historia de Usuario
+
+### HU5
+**Descripción:**  
+Como cliente que busca tomar un préstamo quiero una simulación recomendada para saber qué monto es más probable que me aprueben.
+
+### Criterios de aceptación
+- Dado que el cliente ingresa sus datos para simular un préstamo, cuando solicita una recomendación, entonces el sistema muestra un monto sugerido con mayor probabilidad de aprobación.
+- Dado que el sistema genera una simulación recomendada, cuando el cliente revisa el resultado, entonces puede identificar fácilmente el monto, cuota y plazos recomendados.
+
+### Post-it relacionados
+- P-34
+
+---
+
+# Endpoint probado
+
+`POST /api/recommendation`
+
+---
+
+# Clase de pruebas
+
+`TestRecommendationHU5`
+
+---
+
+# Caso de prueba 1
+
+## Nombre
+`test_hu5_recommendation_normal`
+
+## Objetivo
+Verificar que un usuario autenticado pueda obtener una simulación recomendada correctamente.
+
+## Contexto de ejecución
+Para ejecutar esta prueba es necesario que los microservicios `auth` y `simulacion` estén levantados.  
+En `setUpClass()` se registra un usuario de prueba, se realiza login y se obtiene un token JWT válido.
+
+## Datos de entrada
+
+| Parámetro | Valor |
+|---|---|
+| Authorization | Bearer `<token válido>` |
+| ingreso | 1000000 |
+
+## Resultado esperado
+
+| Elemento | Valor esperado |
+|---|---|
+| Código HTTP | 200 OK |
+| cuota | 300000 |
+| monto | 7200000 |
+| plazo | 24 |
+
+## Resultado obtenido
+
+| Elemento | Valor obtenido |
+|---|---|
+| Código HTTP | 200 OK |
+| cuota | 300000 |
+| monto | 7200000 |
+| plazo | 24 |
+
+La prueba fue exitosa y el endpoint retornó los valores esperados.
+
+## Estado
+Aprobado
+
+---
+
+# Caso de prueba 2
+
+## Nombre
+`test_hu5_recommendation_lower_income`
+
+## Objetivo
+Verificar que el sistema ajuste correctamente la simulación recomendada cuando el usuario ingresa un menor nivel de ingreso.
+
+## Contexto de ejecución
+Para ejecutar esta prueba es necesario que los microservicios `auth` y `simulacion` estén levantados.  
+En `setUpClass()` se registra un usuario de prueba, se realiza login y se obtiene un token JWT válido.
+
+## Datos de entrada
+
+| Parámetro | Valor |
+|---|---|
+| Authorization | Bearer `<token válido>` |
+| ingreso | 500000 |
+
+## Resultado esperado
+
+| Elemento | Valor esperado |
+|---|---|
+| Código HTTP | 200 OK |
+| cuota | 150000 |
+| monto | 3600000 |
+| plazo | 24 |
+
+## Resultado obtenido
+
+| Elemento | Valor obtenido |
+|---|---|
+| Código HTTP | 200 OK |
+| cuota | 150000 |
+| monto | 3600000 |
+| plazo | 24 |
+
+La prueba fue exitosa y el endpoint ajustó correctamente los valores de la recomendación.
+
+## Estado
+Aprobado
+
+---
+
+# Resultado de ejecución
+
+Las pruebas fueron ejecutadas utilizando el framework `unittest` de Python.
+
+Resultado obtenido:
+
+```text
+Ran 2 tests in 0.413s
+
+OK
