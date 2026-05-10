@@ -82,7 +82,8 @@ Fallido
 ### Información adicional
 Se consideran ambas pruebas exitosas ya que el primero nos mostró que el sistema está funcionando según lo requerido, mientras que el segundo
 nos señaló un problema importante a corregir en el sistema.
-*Tiempo de desarrollo*: 4 horas
+
+**Tiempo de desarrollo**: 4 horas
 
 
 
@@ -207,3 +208,9 @@ Resultado obtenido:
 Ran 2 tests in 0.358s
 
 OK
+```
+
+### Información adicional
+Se consideran ambas pruebas exitosas, con ambos resultados de testing *aprobados*.
+
+**Tiempo de desarrollo**: 3 horas
