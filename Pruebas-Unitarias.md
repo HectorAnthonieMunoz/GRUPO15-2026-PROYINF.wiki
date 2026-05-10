@@ -43,3 +43,37 @@ La prueba fue exitosa y el endpoint retornó código HTTP 200 con los valores es
 
 ### Estado 
 Aprobado
+
+## Segundo caso de prueba 
+**Nombre:** "test_recommendation_without_token"
+
+### Objetivo
+Verificar que el sistema rechace la solicitud de recomendación cuando el usuario no envía token de autenticación.
+
+### Contexto de ejecucion
+Para ejecutar esta prueba es necesario que los microservicios auth y simulacion estén levantados. En setUpClass() se registra un usuario de prueba, se realiza login y se obtiene un token JWT válido, el cual se utiliza para consumir el endpoint.
+
+### Datos de entrada
+
+| Parámetro | Valor |
+|----------|-------|
+| Authorization | No enviado |
+| ingreso | 1000000 |
+
+### Resultado esperado
+
+| Elemento | Valor esperado |
+|----------|----------------|
+| Código HTTP | 401 Unauthorized |
+| Mensaje | "Usuario no autenticado" |
+
+### Resultado obtenido
+
+| Elemento | Valor obtenido |
+|----------|----------------|
+| Código HTTP | 200 OK |
+
+La prueba falló, ya que el sistema permitió generar una recomendación sin autenticación.
+
+### Estado 
+Fallido
