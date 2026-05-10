@@ -79,6 +79,11 @@ La prueba falló, ya que el sistema permitió generar una recomendación sin aut
 Fallido
 
 
+### Información adicional
+Se consideran ambas pruebas exitosas ya que el primero nos mostró que el sistema está funcionando según lo requerido, mientras que el segundo
+nos señaló un problema importante a corregir en el sistema.
+*Tiempo de desarrollo*: 4 horas
+
 
 
 
