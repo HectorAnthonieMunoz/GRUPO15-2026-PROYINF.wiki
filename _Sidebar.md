@@ -39,6 +39,6 @@
 - [Planning Poker](./Planning-Poker)
 - [Descripcion del proceso ](./Descripcion-del-proceso)
 
-## 🎯 Hito 2
+## 🎯 Hito 3
 
 - [Pruebas Unitarias](./Pruebas-unitarias)
