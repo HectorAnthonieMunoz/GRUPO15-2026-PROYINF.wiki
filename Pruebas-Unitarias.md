@@ -12,7 +12,24 @@
 Verificar que un usuario autenticado pueda solicitar una recomendación personalizada de crédito.
 
 ### Contexto de ejecucion
-* Microservicio auth en ejecución.
-* Microservicio simulacion en ejecución.
-* Usuario registrado previamente.
-* Token JWT válido.
+Para ejecutar esta prueba es necesario que los microservicios auth y simulacion estén levantados. En setUpClass() se registra un usuario de prueba, se realiza login y se obtiene un token JWT válido, el cual se utiliza para consumir el endpoint.
+
+### Datos de entrada
+
+| Parámetro | Valor |
+|----------|-------|
+| Authorization | Bearer `<token válido>` |
+| ingreso | 1000000 |
+
+### Resultado esperado
+
+| Elemento | Valor esperado |
+|----------|----------------|
+| Código HTTP | 200 OK |
+| cuota | 300000 |
+| monto | 7200000 |
+| plazo | 24 |
+
+### Resultado obtenido
+
+La prueba fue exitosa y el endpoint retornó código HTTP 200 con los valores esperados.
