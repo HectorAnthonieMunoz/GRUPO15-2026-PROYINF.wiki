@@ -32,4 +32,14 @@ Para ejecutar esta prueba es necesario que los microservicios auth y simulacion 
 
 ### Resultado obtenido
 
+| Elemento | Valor obtenido |
+|----------|----------------|
+| Código HTTP | 200 OK |
+| cuota | 300000 |
+| monto | 7200000 |
+| plazo | 24 |
+
 La prueba fue exitosa y el endpoint retornó código HTTP 200 con los valores esperados.
+
+### Estado 
+Aprobado
