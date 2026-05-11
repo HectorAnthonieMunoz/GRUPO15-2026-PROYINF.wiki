@@ -16,12 +16,12 @@ Descripción: Como usuario, quiero conocer mi probabilidad real de aprobación b
 
 ### ⏱️ Registro de Trabajo
 
-Tiempo estimado: 8 horas.  
+Tiempo estimado: *8 horas*.  
 
 
-Tiempo real empleado: 10 horas.  
+Tiempo real empleado: *10 horas*.  
 
 
 Justificación de la HU: Se priorizó esta HU por ser el núcleo de la propuesta de valor del simulador, reduciendo la incertidumbre del usuario antes de pasar a la etapa de solicitud.  
 
-Estado: Finalizado ✅
+Estado: *Finalizado* ✅
