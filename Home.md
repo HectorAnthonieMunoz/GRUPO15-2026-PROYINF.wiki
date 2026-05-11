@@ -55,6 +55,6 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 ### Contenido del Hito 3
 
-1. [HU-1: Estimación de Probabilidad de Aprobación Personalizada](./HU-1:-Estimación-de-Probabilidad-de-Aprobación-Personalizada)
+1. [HU 1: Estimación de Probabilidad de Aprobación Personalizada](./HU-1:-Estimación-de-Probabilidad-de-Aprobación-Personalizada)
 
 2. [Pruebas Unitarias](./Pruebas-unitarias)
