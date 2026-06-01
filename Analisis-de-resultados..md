@@ -49,11 +49,3 @@ Para asegurar la protección de la funcionalidad y mantener la consistencia con 
 Se agrega el siguiente criterio de aceptación:
 
 > Dado que el cliente desea obtener una simulación recomendada, cuando solicita una recomendación, entonces debe encontrarse autenticado en el sistema.
-
----
-
-## Conclusión
-
-Las pruebas ejecutadas durante el Hito 3 permitieron validar la funcionalidad principal de generación de recomendaciones y, al mismo tiempo, detectar un problema relacionado con la autenticación de usuarios.
-
-Como resultado, las historias de usuario HU1 y HU5 fueron modificadas para incorporar explícitamente requisitos de autenticación, mejorando la seguridad y el control de acceso de la plataforma.
