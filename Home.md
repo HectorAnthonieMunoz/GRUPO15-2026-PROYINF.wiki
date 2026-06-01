@@ -60,5 +60,5 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 2. [Pruebas Unitarias](./Pruebas-unitarias)
 
 ### Contenido del Hito 4
-
-1. [Iteración de HU](./iteración-de-hu)
+1. [Evaluación de Arquitectura](./Evaluación-de-arquitectura)
+2. [Iteración de HU](./iteración-de-hu)
