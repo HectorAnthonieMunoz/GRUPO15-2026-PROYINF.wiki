@@ -61,4 +61,4 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 ### Contenido del Hito 4
 
-1. [Análisis](./Analisis_de_resultados)
+1. [Análisis](./iteracion_de_hu)
