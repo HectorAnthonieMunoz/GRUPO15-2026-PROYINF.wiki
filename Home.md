@@ -61,4 +61,4 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 ### Contenido del Hito 4
 
-1. [Iteración de HU](./iteración_de_hu)
+1. [Iteración de HU](./iteración-de-hu)
