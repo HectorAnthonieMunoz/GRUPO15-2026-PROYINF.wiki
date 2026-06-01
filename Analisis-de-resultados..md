@@ -2,13 +2,13 @@
 
 ## Análisis de resultados de pruebas
 
-Durante el Hito 3 se ejecutaron pruebas unitarias sobre el endpoint `POST /api/recommendation`, asociado a las historias de usuario HU1 y HU5.
+Se ejecutaron pruebas unitarias sobre el endpoint `POST /api/recommendation`, asociado a las historias de usuario HU1 y HU5.
 
 Los resultados obtenidos permitieron comprobar que la funcionalidad principal del endpoint opera correctamente. Las pruebas `test_recommendation_success`, `test_hu5_recommendation_normal` y `test_hu5_recommendation_lower_income` finalizaron exitosamente, retornando los valores esperados de monto recomendado, cuota y plazo para distintos niveles de ingreso.
 
-Sin embargo, la prueba `test_recommendation_without_token` evidenció un defecto en el sistema. En este caso se esperaba una respuesta HTTP 401 (Unauthorized) al no enviar un token de autenticación, pero el endpoint respondió HTTP 200 (OK), generando igualmente una recomendación.
+Sin embargo, la prueba `test_recommendation_without_token` falló. Se esperaba una respuesta HTTP 401 (Unauthorized) al no enviar un token de autenticación, pero el endpoint respondió HTTP 200 (OK), generando igualmente la recomendación.
 
-Este resultado demuestra que actualmente el endpoint permite el acceso sin autenticación, lo que representa un riesgo de seguridad y un problema de control de acceso para la plataforma.
+Esto significa que el endpoint permite acceso no autorizado, siendo así un riesgo de seguridad y un problemo de control de acceso.
 
 ---
 
