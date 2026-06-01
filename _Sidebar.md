@@ -42,3 +42,10 @@
 ## 🎯 Hito 3
 - [HU 1: Estimación de Probabilidad de Aprobación Personalizada](./HU-1:-Estimación-de-Probabilidad-de-Aprobación-Personalizada)
 - [Pruebas Unitarias](./Pruebas-unitarias)
+
+
+## 🎯 Hito 4
+- [Evaluación de Arquitectura](./Evaluación-de-arquitectura)
+- [Iteración de HU](./iteración-de-hu)
+
+
