@@ -46,7 +46,6 @@
 
 ## 🎯 Hito 4
 - [Evaluación de Arquitectura](./Evaluación-de-arquitectura)
-- [Consistencia de datos y acoplamiento en flujos distribuidos](./Concern-2:-Consistencia-de-datos-y-acoplamiento-en-flujos-distribuidos)
 - [Iteración de HU](./iteración-de-hu)
 
 
