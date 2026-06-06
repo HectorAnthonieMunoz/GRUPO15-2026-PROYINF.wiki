@@ -104,3 +104,59 @@ Los principales riesgos detectados son:
 * Degradación total de la plataforma (efecto dominó) ante la indisponibilidad de un único microservicio.
 * Pérdida o duplicación de transacciones debido a fallos de red no gestionados durante llamadas operacionales.
 * Dificultad para diagnosticar y trazar el origen de un fallo transaccional a lo largo de la arquitectura distribuida.
+
+# Concern 3: Agilidad y disponibilidad del sistema
+
+Finalmente, el último concern relevante del cliente es la disponibilidad *24/7* junto con la agilidad del proceso. Es importante que cuando un usuario quiera cotizar un préstamo, sin importar la hora, pueda cotizarlo y eventualmente, iniciar el proceso de evaluación financiera.
+
+## Impacto en atributos de calidad
+
+- **Disponibilidad:** el sistema debe estar operativo de forma continua para permitir simulaciones, solicitudes, pagos, desembolsos y consultas *24/7*.
+- **Rendimiento:** las operaciones críticas (simulación, recomendación personalizada y carga de documentos) deben responder rápido para no empeorar la experiencia de usuario.
+- **Escalabilidad:** la plataforma debe soportar *peaks* de carga, especialmente durante campañas masivas o periodos de alta demanda.
+- **Usabilidad:** proceso simple y rápido. No genera fricción al usuario.
+
+## Cómo impacta en decisiones de arquitectura
+
+Para abordar este concern, la arquitectura debe diseñarse considerando alta disponibilidad y respuesta rápida en los flujos principales del negocio. En una solución basada en microservicios, esto implica que:
+
+- Se debe evitar que los servicios críticos detengan todo el flujo.
+- Debe ser tolerante a fallos.
+- Las operaciones que no necesitan respuesta inmediata se permita hacerse de forma asíncrona.
+- Incorporación de timeouts.
+- Monitoreo y logs para detectar de forma temprana caídas o lentitud.
+
+Esto influye directamente en la elección de patrones de comunicación entre microservicios, en la orquestación de contenedores, en el uso de colas o eventos, en la estrategia de despliegue y en la definición de SLAs internos por servicio.
+
+## Evaluación del diseño actual
+
+La solución actual busca responder al objetivo del cliente de digitalizar el proceso de préstamos de consumo y permitir autoatención mediante canales digitales. Sin embargo, la disponibilidad 24/7 no depende sólo de que el frontend esté disponible, sino de que todo el flujo crítico pueda operar de manera confiable: simulación, recomendación, solicitud, validación de antecedentes, evaluación de riesgo, firma, activación, desembolso y pago de cuotas.
+
+A partir de los concerns anteriores, se observa que existen riesgos de acoplamiento temporal y problemas de conectividad entre servicios. Esto afecta directamente este concern, porque si un microservicio requerido por el flujo no está disponible, el usuario podría quedar bloqueado en medio del proceso. Por ejemplo, si el servicio de recomendación, evaluación de riesgo o carga documental falla, la experiencia deja de ser ágil y el sistema pierde continuidad operacional.
+
+## Cambios necesarios para abordar el concern
+
+- Monitoreo continuo a servicios críticos y alertas ante caídas.
+- Mecanismos de resiliencia.
+- Definir operaciones asíncronas y síncronas.
+- Permitir que los servicios críticos escalen junto a la demanda.
+- Permitir al usuario avanzar parcialmente si algún servicio no se encuentra disponible.
+
+## Trade-offs
+
+La principal decisión de arquitectura aquí es el equilibrio entre agilidad, disponibilidad y consistencia. Si todo el proceso se ejecuta de forma síncrona y secuencial, es más simple asegurar consistencia inmediata, pero el sistema se vuelve más lento y más vulnerable a fallos en cascada.
+
+También existe un trade-off entre:
+
+- **Respuesta inmediata**: entregar al usuario una simulación o recomendación rápida, aunque algunos datos aún estén pendientes de validación.
+- **Precisión del resultado**: esperar todas las validaciones externas antes de entregar una respuesta definitiva.
+
+## Riesgos asociados
+
+Los principales riesgos detectados son:
+
+- Caída del sistema en horarios no hábiles, afectando el objetivo de operación 24/7.
+- Lentitud en simulaciones o recomendaciones, provocando abandono del proceso por parte del cliente.
+- Fallos en servicios externos que bloqueen solicitudes, firmas, pagos o desembolsos.
+- Caídas en cascada por dependencias síncronas entre microservicios.
+- Incapacidad de soportar campañas masivas o aumentos bruscos de demanda.
