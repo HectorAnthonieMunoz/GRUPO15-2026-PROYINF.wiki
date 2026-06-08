@@ -27,11 +27,11 @@ Por esto, el problema no está tanto en el cálculo de la recomendación, sino e
 
 | HU original | Prueba / hallazgo | Resultado | Problema detectado | Decisión | Cambio realizado |
 |---|---|---|---|---|---|
-| HU1 | `test_recommendation_success` | Aprobado | La recomendación funciona correctamente | Modificar | Se mantiene la funcionalidad |
-| HU1 | `test_recommendation_without_token` | Fallido | Se puede pedir recomendación sin token | Modificar | Se agrega autenticación obligatoria |
-| HU5 | Prueba con ingreso normal | Aprobado | El cálculo funciona bien | Modificar | Se mantiene la lógica |
-| HU5 | Prueba con ingreso menor | Aprobado | La recomendación se ajusta según ingreso | Modificar | Se mantiene el cálculo, pero con autenticación |
-| HU1 / HU5 | Revisión de arquitectura | Hallazgo | JWT existe, pero no se aplica bien en este endpoint | Modificar | Se actualizan criterios y tareas |
+| HU1 | `test_recommendation_success` | Aprobado | La recomendación funciona correctamente | Mantener funcionalidad | Se mantiene el cálculo de recomendación |
+| HU1 | `test_recommendation_without_token` | Fallido | Se puede pedir recomendación sin token | Modificar HU | Se agrega autenticación obligatoria |
+| HU5 | Prueba con ingreso normal | Aprobado | El cálculo funciona bien | Mantener funcionalidad | Se mantiene la lógica |
+| HU5 | Prueba con ingreso menor | Aprobado | La recomendación se ajusta según ingreso | Mantener funcionalidad | Se mantiene el cálculo |
+| HU1 / HU5 | Revisión de arquitectura | Hallazgo | JWT existe, pero no se aplica bien en este endpoint | Modificar HU | Se actualizan criterios y tareas |
 
 ---
 
