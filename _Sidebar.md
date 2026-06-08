@@ -47,5 +47,5 @@
 ## 🎯 Hito 4
 - [Evaluación de Arquitectura](./Evaluación-de-arquitectura)
 - [Iteración de HU](./iteración-de-hu)
-
+- [Registro de Trabajo](./Registro-de-trabajo)
 
