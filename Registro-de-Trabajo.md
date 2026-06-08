@@ -18,4 +18,4 @@ Aquí abajo se encuentra el detalle de lo que hicimos y cuánto tiempo nos tomó
 
 ## ¿Dónde quedó el registro de todo esto?
 
-Para que todo sea transparente y no se pierda nada, dejamos constancia de los cambios directamente en el repositorio del proyecto. Actualizamos la documentación, modificamos las Historias de Usuario y ajustamos los diagramas de arquitectura. Así cualquiera puede revisar el hilo conductor entre los problemas que encontramos, los resultados de las pruebas y las soluciones que terminamos aplicando.
+Para que todo sea transparente y no se pierda nada, dejamos constancia de los cambios directamente en el repositorio del proyecto. Actualizamos la documentación, modificamos las Historias de Usuario y registramos las decisiones derivadas del análisis realizado. De esta forma queda registrado qué problemas encontramos, qué mostraron las pruebas y qué cambios se hicieron para solucionarlos.
