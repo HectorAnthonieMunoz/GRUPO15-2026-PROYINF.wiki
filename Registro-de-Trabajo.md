@@ -1,4 +1,4 @@
-# Registro de trabajo (Hito 4)
+# Registro de trabajo
 
 Durante este hito se enfocó en evaluar la arquitectura del proyecto, analizar algunos puntos críticos (*concerns*), revisar cómo nos fue con las pruebas del hito anterior y ajustar un par de historias de usuario. 
 
