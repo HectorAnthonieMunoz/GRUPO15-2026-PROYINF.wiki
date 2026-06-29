@@ -64,3 +64,5 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 2. [Iteración de HU](./iteración-de-hu)
 
 ### Contenido del Hito 5
+1. [Quality Issues](./quality-issues)
+
