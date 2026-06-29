@@ -43,3 +43,7 @@ app.use(
 
 
 Esta configuración reduce la posibilidad de ataque al limitar el acceso desde el navegador únicamente a un origen confiable. Esto no afecta la comunicación entre microservicios ni integraciones backend, ya que CORS solo aplica a clientes en navegador, por lo que el funcionamiento del sistema se mantiene intacto.
+
+
+
+A pesar de que ambos issues eran de importancia alta, también decían "make sure", es decir que si bien se entendió el riesgo de seguridad en el codigo, y se tomaron pasos para mitigarlo, estás no dejarán de aparecer, y por ende, no se pueden marcar como resueltas en SonarQ.
