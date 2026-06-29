@@ -13,10 +13,18 @@ simulacion:
 
 Para arreglar esto, podemos crear un .dockerignore justamente para evitar cargar el .env, siendo que el compose inyectará las variables de entorno de todas formas.
 
-'''
+```
 node_modules
 .env
 .git
 .gitignore
 coverage
-'''
+```
+Lo mismo se hizo para todos los servicios.
+
+
+# Issue 2
+
+<img width="895" height="600" alt="image" src="https://github.com/user-attachments/assets/30f720a2-e88d-4c10-a61c-8b58a8af35c9" />
+
+Es tambien un problema de seguridad. Eso significa que cualquier sitio web puede interactuar con nuestra API, lo cual es demasiado permisivo.
