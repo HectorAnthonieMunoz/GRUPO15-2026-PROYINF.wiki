@@ -64,7 +64,7 @@ De las 2023 solicitudes fallidas, 2021 corresponden a solicitudes que recibieron
 
 El siguiente gráfico muestra el tiempo de respuesta de las solicitudes ejecutadas durante la prueba P1. La línea horizontal representa el umbral esperado de 1000 ms.
 
-<img width="1920" height="907" alt="response-time" src="https://github.com/user-attachments/assets/ff96ce59-8599-4959-979f-95865e48f9ba" />
+<img width="1920" height="500" alt="response-time" src="https://github.com/user-attachments/assets/ff96ce59-8599-4959-979f-95865e48f9ba" />
 
 A partir del gráfico se observa que durante los primeros segundos la mayoría de las respuestas se mantuvo bajo el límite esperado. Sin embargo, a medida que aumentó la concurrencia, aparecieron bloques de solicitudes con tiempos superiores a 1000 ms, alcanzando valores máximos cercanos a 2261 ms.
 
