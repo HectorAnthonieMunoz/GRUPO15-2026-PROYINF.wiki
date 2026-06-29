@@ -65,4 +65,5 @@ Esta Wiki reúne información asociada a cada hito y la documentación general d
 
 ### Contenido del Hito 5
 1. [Quality Issues](./quality-issues)
+2. [Re-estimación de HUs](./Re‐estimación-de-HU)
 
