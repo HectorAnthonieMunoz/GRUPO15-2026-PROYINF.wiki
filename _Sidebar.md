@@ -51,5 +51,6 @@
 
 ## 🎯 Hito 5
 - [Quality issues](./quality-issues)
+- [Pruebas de carga](./pruebas-de-carga)
 - [Re‐estimación de HU](./Re‐estimación-de-HU)
 
