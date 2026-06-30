@@ -49,3 +49,7 @@
 - [Iteración de HU](./iteración-de-hu)
 - [Registro de Trabajo](./Registro-de-trabajo)
 
+## 🎯 Hito 5
+- [quality issues](./quality-issues)
+- [Re‐estimación de HU](./Re‐estimación-de-HU)
+
